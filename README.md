@@ -36,9 +36,11 @@ View info about a satellite above. <br>
 
 [Plants That Need Watering](https://github.com/calikasten/scriptable/blob/main/scripts/plants-that-need-watering.js) <br>
 Displays a list of plants that should be watered today. Plant watering is logged via the [Log Plant Watering](https://github.com/calikasten/siri-shortcuts/blob/main/Log%20Plant%20Watering.shortcut) Shortcut.
+
 https://github.com/user-attachments/assets/ab145ccd-9a7f-44b9-ad72-96e6e898ffe3
 
 ## Productivity
 [Sticky Note](https://github.com/calikasten/scriptable/blob/main/Scripts/Sticky%20Note.js) <br>
 Displays text as a "sticky note". Original author [drewkerr](https://github.com/drewkerr). <br>
+
 https://github.com/user-attachments/assets/aece2705-6318-458c-a710-420a11744366
